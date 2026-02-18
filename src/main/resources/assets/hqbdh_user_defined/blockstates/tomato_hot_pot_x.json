@@ -1,0 +1,49 @@
+{
+  "multipart": [
+    {
+      "when": {"north": "true"},
+      "apply": {"model": "hqbdh_user_defined:block/hot_pot_side"}
+    },
+    {
+      "when": {"east": "true"},
+      "apply": {"model": "hqbdh_user_defined:block/hot_pot_side", "y": 90}
+    },
+    {
+      "when": {"south": "true"},
+      "apply": {"model": "hqbdh_user_defined:block/hot_pot_side", "y": 180}
+    },
+    {
+      "when": {"west": "true"},
+      "apply": {"model": "hqbdh_user_defined:block/hot_pot_side", "y": 270}
+    },
+    {
+      "when": {"down": "true"},
+      "apply": {"model": "hqbdh_user_defined:block/hot_pot_bottom"}
+    },
+    {
+      "when": {"up": "true", "pot_type": "0"},
+      "apply": {"model": "hqbdh_user_defined:block/tomato_hot_pot"}
+    },
+    {
+      "when": {"up": "true", "pot_type": "1"},
+      "apply": {"model": "hqbdh_user_defined:block/strawberry_marshmallow"}
+    },
+    {
+      "when": {"up": "true", "pot_type": "2"},
+      "apply": {"model": "hqbdh_user_defined:block/plain_hot_pot"}
+    },
+    {
+      "when": {"up": "true", "pot_type": "3"},
+      "apply": {"model": "hqbdh_user_defined:block/milk_hot_pot"}
+    },
+    {
+      "when": {"up": "true", "pot_type": "4"},
+      "apply": {"model": "hqbdh_user_defined:block/mixplain_spicy_hot_pot"}
+    },
+    {
+      "when": {"up": "true", "pot_type": "5"},
+      "apply": {"model": "hqbdh_user_defined:block/spicy_hot_pot"}
+    }
+
+  ]
+}

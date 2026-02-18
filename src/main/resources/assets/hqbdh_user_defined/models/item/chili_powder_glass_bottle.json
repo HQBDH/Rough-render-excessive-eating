@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "hqbdh_user_defined:item/chili_powder_glass_bottle"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "hqbdh_user_defined:block/jiaozi", "y": 0 },
+    "facing=south": { "model": "hqbdh_user_defined:block/jiaozi", "y": 180 },
+    "facing=west": { "model": "hqbdh_user_defined:block/jiaozi", "y": 270 },
+    "facing=east": { "model": "hqbdh_user_defined:block/jiaozi", "y": 90 }
+  }
+}

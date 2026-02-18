@@ -1,0 +1,23 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:pink_dye",
+    "hqbdh_user_defined:strawberry_marshmallow_block",
+    {
+      "id": "bakery:strawberry_jam",
+      "required": false
+    },
+    {
+      "id": "neapolitan:strawberries",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily:strawberry",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily:strawberryjam",
+      "required": false
+    }
+  ]
+}

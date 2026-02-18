@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "hqbdh_user_defined:item/red_oil_glass_bottle"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "builtin/entity",
+   "textures": {
+    "particle": "hqbdh_user_defined:block/go_wood"
+  }
+}

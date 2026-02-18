@@ -1,0 +1,18 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:stone",
+    {
+      "id": "flavor_immersed_daily:salt",
+      "required": false
+    },
+    {
+      "id": "salt:salt",
+      "required": false
+    },
+    {
+      "id": "salt:raw_rock_salt",
+      "required": false
+    }
+  ]
+}

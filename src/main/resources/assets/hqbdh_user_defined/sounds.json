@@ -1,0 +1,47 @@
+{
+  "food.hqbdh_user_defined.smelting_station": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "hqbdh_user_defined:food/hqbdh_user_defined/smelting_station",
+        "stream": true
+      }
+    ]
+  },
+  "food.minecraft.cooked_porkchop": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "hqbdh_user_defined:food/minecraft/cooked_porkchop",
+        "stream": true
+      }
+    ]
+  },
+  "food.farmersdelight.tomato": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "hqbdh_user_defined:food/farmersdelight/tomato",
+        "stream": true
+      }
+    ]
+  },
+  "food.minecraft.apple": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "hqbdh_user_defined:food/minecraft/apple",
+        "stream": true
+      }
+    ]
+  },
+  "food.minecraft.cooked_beef": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "hqbdh_user_defined:food/minecraft/cooked_beef",
+        "stream": true
+      }
+    ]
+  }
+}

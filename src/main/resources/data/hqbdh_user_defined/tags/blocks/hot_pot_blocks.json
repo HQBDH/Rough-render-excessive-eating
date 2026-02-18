@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "hqbdh_user_defined:tomato_hot_pot",
+    "hqbdh_user_defined:plain_hot_pot",
+    "hqbdh_user_defined:milk_hot_pot",
+    "hqbdh_user_defined:spicy_hot_pot",
+    "hqbdh_user_defined:mixplain_spicy_hot_pot",
+    "hqbdh_user_defined:strawberry_marshmallow_pot"
+  ]
+}

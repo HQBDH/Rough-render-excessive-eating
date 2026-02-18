@@ -1,0 +1,20 @@
+{
+    "variants": {
+        "facing=north": {
+            "model": "hqbdh_user_defined:block/long_an_shan_work_block",
+            "y": 180
+        },
+        "facing=south": {
+            "model": "hqbdh_user_defined:block/long_an_shan_work_block",
+            "y": 0
+        },
+        "facing=west": {
+            "model": "hqbdh_user_defined:block/long_an_shan_work_block",
+            "y": 90
+        },
+        "facing=east": {
+            "model": "hqbdh_user_defined:block/long_an_shan_work_block",
+            "y": 270
+        }
+    }
+}

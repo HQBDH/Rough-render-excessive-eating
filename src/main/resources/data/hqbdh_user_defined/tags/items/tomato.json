@@ -1,0 +1,18 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:red_dye",
+    {
+      "id": "farmersdelight:tomato",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:tomato_sauce",
+      "required": false
+    },
+    {
+      "id": "#forge:crops/tomato",
+      "required": false
+    }
+  ]
+}

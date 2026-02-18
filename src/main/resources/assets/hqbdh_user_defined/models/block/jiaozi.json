@@ -1,0 +1,149 @@
+{
+	"textures": {
+		"0": "hqbdh_user_defined:block/mian_meat",
+		"1": "hqbdh_user_defined:block/mian_zhu",
+		"2": "hqbdh_user_defined:block/mian_ding",
+		"3": "hqbdh_user_defined:block/mian_di",
+		"particle": "hqbdh_user_defined:block/mian_lizi"
+	},
+	"render_type": "cutout",
+	"elements": [
+		{
+			"from": [8, 1, 4],
+			"to": [9, 3, 14],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 1, 4]},
+			"faces": {
+				"north": {"uv": [2, 4, 3, 6], "texture": "#3"},
+				"east": {"uv": [0, 0, 10, 2], "texture": "#3"},
+				"south": {"uv": [3, 4, 4, 6], "texture": "#3"},
+				"west": {"uv": [0, 2, 10, 4], "texture": "#3"},
+				"up": {"uv": [1, 14, 0, 4], "texture": "#3"},
+				"down": {"uv": [2, 4, 1, 14], "texture": "#3"}
+			}
+		},
+		{
+			"from": [8, 3, 5],
+			"to": [9, 4, 13],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 3, 5]},
+			"faces": {
+				"north": {"uv": [4, 4, 6, 6], "texture": "#2"},
+				"east": {"uv": [0, 2, 12, 4], "texture": "#2"},
+				"south": {"uv": [4, 4, 6, 6], "texture": "#2"},
+				"west": {"uv": [0, 2, 12, 4], "texture": "#2"},
+				"up": {"uv": [0, 4, 2.25, 16], "texture": "#2"},
+				"down": {"uv": [0, 0, 2, 16], "texture": "#2"}
+			}
+		},
+		{
+			"from": [8, 4, 6],
+			"to": [9, 5, 12],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 4, 6]},
+			"faces": {
+				"north": {"uv": [4, 4, 6, 6], "texture": "#2"},
+				"east": {"uv": [0, 0, 12, 2], "texture": "#2"},
+				"south": {"uv": [4, 6, 6, 8], "texture": "#2"},
+				"west": {"uv": [0, 2, 12, 4], "texture": "#2"},
+				"up": {"uv": [2, 16, 0, 4], "texture": "#2"},
+				"down": {"uv": [4, 4, 2, 16], "texture": "#2"}
+			}
+		},
+		{
+			"from": [8.5, 0, 6.001],
+			"to": [11.5, 3, 11.999],
+			"rotation": {"angle": 45, "axis": "z", "origin": [8, 0, 6]},
+			"color": 9,
+			"faces": {
+				"north": {"uv": [0, 0, 3, 3], "texture": "#0"},
+				"east": {"uv": [1.002, 0, 7, 3], "texture": "#0"},
+				"south": {"uv": [0, 0, 3, 3], "texture": "#0"},
+				"west": {"uv": [0, 0, 5.998, 3], "texture": "#0"},
+				"up": {"uv": [0, 0, 3, 5.998], "texture": "#0"},
+				"down": {"uv": [0, 1.002, 3, 7], "texture": "#0"}
+			}
+		},
+		{
+			"from": [7, 0, 6],
+			"to": [10, 4, 12],
+			"rotation": {"angle": 0, "axis": "y", "origin": [7, 0, 6]},
+			"faces": {
+				"north": {"uv": [0, 8, 3, 12], "texture": "#1"},
+				"east": {"uv": [0, 0, 6, 4], "texture": "#1"},
+				"south": {"uv": [3, 8, 6, 12], "texture": "#1"},
+				"west": {"uv": [0, 4, 6, 8], "texture": "#1"},
+				"up": {"uv": [9, 6, 6, 0], "texture": "#1"},
+				"down": {"uv": [9, 6, 6, 12], "texture": "#1"}
+			}
+		},
+		{
+			"from": [7, 0, 6.001],
+			"to": [9, 2, 11.999],
+			"rotation": {"angle": 45, "axis": "z", "origin": [7, 0, 6]},
+			"faces": {
+				"north": {"uv": [4, 4, 6, 6], "texture": "#0"},
+				"east": {"uv": [0, 0, 6, 2], "texture": "#0"},
+				"south": {"uv": [6, 0, 8, 2], "texture": "#0"},
+				"west": {"uv": [0, 2, 6, 4], "texture": "#0"},
+				"up": {"uv": [2, 10, 0, 4], "texture": "#0"},
+				"down": {"uv": [4, 4, 2, 10], "texture": "#0"}
+			}
+		},
+		{
+			"from": [10, 1, 6.001],
+			"to": [12, 3, 11.999],
+			"rotation": {"angle": -45, "axis": "z", "origin": [10, 3, 6]},
+			"faces": {
+				"north": {"uv": [4, 4, 6, 6], "rotation": 270, "texture": "#0"},
+				"east": {"uv": [2, 10, 0, 4], "rotation": 90, "texture": "#0"},
+				"south": {"uv": [6, 0, 8, 2], "rotation": 90, "texture": "#0"},
+				"west": {"uv": [4, 4, 2, 10], "rotation": 90, "texture": "#0"},
+				"up": {"uv": [0, 2, 6, 4], "rotation": 90, "texture": "#0"},
+				"down": {"uv": [0, 0, 6, 2], "rotation": 90, "texture": "#0"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"translation": [0, 8.25, 0]
+		},
+		"thirdperson_lefthand": {
+			"translation": [0, 8.5, 0]
+		},
+		"firstperson_righthand": {
+			"translation": [0, 7.25, 0]
+		},
+		"firstperson_lefthand": {
+			"translation": [0, 8.75, 0]
+		},
+		"ground": {
+			"translation": [0, 6, 0]
+		},
+		"gui": {
+			"rotation": [0, 90, 0],
+			"translation": [-0.5, 4.5, 0]
+		},
+		"fixed": {
+			"rotation": [0, 90, 0]
+		},
+		"on_shelf": {
+			"rotation": [0, 90, 0]
+		}
+	},
+	"groups": [
+		{
+			"name": "饺子皮",
+			"origin": [8, 8, 8],
+			"color": 0,
+			"children": [
+				0,
+				1,
+				2,
+				{
+					"name": "饺子身",
+					"origin": [8, 8, 8],
+					"color": 0,
+					"children": [3, 4, 5, 6]
+				}
+			]
+		}
+	]
+}

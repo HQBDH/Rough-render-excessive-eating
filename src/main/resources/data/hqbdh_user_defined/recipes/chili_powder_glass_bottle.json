@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "hqbdh_user_defined:spicy"
+    },
+    {
+      "item": "minecraft:glass_bottle"
+    }
+  ],
+  "result": {
+    "item": "hqbdh_user_defined:chili_powder_glass_bottle",
+    "count": 8
+  }
+}

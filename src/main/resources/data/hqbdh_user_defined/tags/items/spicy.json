@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:weeping_vines",
+    "hqbdh_user_defined:chili_powder_glass_bottle",
+    {
+      "id": "flavor_immersed_daily:redrepper",
+      "required": false
+    },
+    {
+      "id": "flavor_immersed_daily:chillipowder",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "hqbdh_user_defined:oil_glass_bottle"
+    },
+    {
+      "item": "minecraft:red_dye"
+    }
+  ],
+  "result": {
+    "item": "hqbdh_user_defined:red_oil_glass_bottle",
+    "count": 2
+  }
+}

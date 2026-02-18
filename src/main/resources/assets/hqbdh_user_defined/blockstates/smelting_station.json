@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "hqbdh_user_defined:block/smelting_station" },
+    "facing=south": { "model": "hqbdh_user_defined:block/smelting_station", "y": 180 },
+    "facing=west": { "model": "hqbdh_user_defined:block/smelting_station", "y": 270 },
+    "facing=east": { "model": "hqbdh_user_defined:block/smelting_station", "y": 90 }
+  }
+}

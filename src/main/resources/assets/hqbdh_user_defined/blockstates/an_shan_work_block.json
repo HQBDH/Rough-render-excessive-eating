@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "facing=north,jiaozi_stage=0": { "model": "hqbdh_user_defined:block/an_shan_work_block", "y": 0 },
+    "facing=south,jiaozi_stage=0": { "model": "hqbdh_user_defined:block/an_shan_work_block", "y": 180 },
+    "facing=west,jiaozi_stage=0": { "model": "hqbdh_user_defined:block/an_shan_work_block", "y": 270 },
+    "facing=east,jiaozi_stage=0": { "model": "hqbdh_user_defined:block/an_shan_work_block", "y": 90 },
+    "facing=north,jiaozi_stage=1": { "model": "hqbdh_user_defined:block/an_shan_work_block", "y": 0 },
+    "facing=south,jiaozi_stage=1": { "model": "hqbdh_user_defined:block/an_shan_work_block", "y": 180 },
+    "facing=west,jiaozi_stage=1": { "model": "hqbdh_user_defined:block/an_shan_work_block", "y": 270 },
+    "facing=east,jiaozi_stage=1": { "model": "hqbdh_user_defined:block/an_shan_work_block", "y": 90 },
+    "facing=north,jiaozi_stage=2": { "model": "hqbdh_user_defined:block/an_shan_work_block", "y": 0 },
+    "facing=south,jiaozi_stage=2": { "model": "hqbdh_user_defined:block/an_shan_work_block", "y": 180 },
+    "facing=west,jiaozi_stage=2": { "model": "hqbdh_user_defined:block/an_shan_work_block", "y": 270 },
+    "facing=east,jiaozi_stage=2": { "model": "hqbdh_user_defined:block/an_shan_work_block", "y": 90 }
+  }
+}
